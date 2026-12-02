@@ -1,7 +1,7 @@
 {
   "updatedAt": "2026-12-02",
   "currency": "HKD",
-  "_note": "價錢單位為港幣。先取 tradein.com.hk（iPhone 以首頁每日價目表為準）；tradein 沒有報價的才用 okhk.store，並以 \"source\": \"okhk\" 標示。price 為 null 即顯示「查詢報價」。更新後執行 npm run prices:snapshot。",
+  "_note": "價錢單位為港幣。Samsung、Galaxy Tab 及 Android 以我們自己的回收價目表為準，不在價目表上的型號／容量 price 設為 null（顯示「查詢報價」）。iPhone、iPad、MacBook：先取 tradein.com.hk（iPhone 以首頁每日價目表為準）；tradein 沒有報價的才用 okhk.store，並以 \"source\": \"okhk\" 標示。更新後執行 npm run prices:snapshot。",
   "categories": [
     {
       "slug": "iphone",
@@ -1205,13 +1205,11 @@
           "variants": [
             {
               "label": "256GB",
-              "price": 7600,
-              "source": "okhk"
+              "price": null
             },
             {
               "label": "512GB",
-              "price": 8800,
-              "source": "okhk"
+              "price": null
             }
           ]
         },

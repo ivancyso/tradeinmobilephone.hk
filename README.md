@@ -27,6 +27,10 @@ npm run build    # 先檢查 prices.json，再輸出到 dist/
 
 ### 價錢來源規則
 
+**Samsung、Galaxy Tab 及 Android（華為、Sony、小米、黑鯊、Honor）：以我們自己的回收價目表為準。** 價目表上沒有的型號或容量，`price` 設為 `null`（顯示「查詢報價」），不用 tradein／okhk 補價。價目表同一型號出現兩個價錢時，取較低者。
+
+以下規則只適用於 iPhone、iPad 及 MacBook：
+
 1. 先用 tradein.com.hk 的價錢（iPhone 以首頁「每日更新」價目表為準，不用型號頁）。同型號不同顏色價錢不同時，取最多顏色的價錢，其餘寫入 `note`。
 2. tradein 沒有報價的，才用 okhk.store 的價錢，並加上 `"source": "okhk"`。
 3. 兩邊都沒有：`price` 設為 `null`，網站顯示「查詢報價」。
@@ -59,7 +63,7 @@ npm run build    # 先檢查 prices.json，再輸出到 dist/
 }
 ```
 
-`category` 可用 `iphone`、`samsung`、`ipad`、`macbook`、`general`，用來決定側欄顯示哪個價格表及型號頁的延伸閱讀。
+`category` 可用 `iphone`、`samsung`、`ipad`、`macbook`、`general`（Galaxy Tab 及 Android 型號頁會顯示 `samsung` 主題的文章），用來決定側欄顯示哪個價格表及型號頁的延伸閱讀。
 
 ## 聯絡方法
 
