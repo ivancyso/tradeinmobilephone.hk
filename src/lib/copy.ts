@@ -20,6 +20,16 @@ export const categoryCopy: Record<string, { h1: string; title: string; intro: st
       { q: 'Z Fold／Z Flip 摺疊機回收要注意甚麼？', a: '驗機會特別檢查內屏有否壓點或保護貼起泡、鉸鏈開合是否順暢，以及外屏顯示是否正常。中間輕微摺痕屬正常，一般不會因此扣價。' },
     ],
   },
+  'galaxy-tab': {
+    h1: 'Samsung Galaxy Tab 平板回收價格表',
+    title: 'Samsung 平板回收價 {year}｜Galaxy Tab S11／S10／S9／S8 二手回收價格表',
+    intro: 'Samsung Galaxy Tab 平板回收價，包括 Tab S11 Ultra、Tab S10、Tab S9、FE 系列及 Tab A9。價格按容量及 Wi-Fi／5G 版本列出，以香港行貨及功能正常為準。',
+    faqs: [
+      { q: 'Galaxy Tab 5G 版與 Wi-Fi 版回收價差幾多？', a: '同型號同容量下，5G（或 LTE）版回收價一般較 Wi-Fi 版高約 $200 至 $300。以本站 {{date}} 參考價計，Galaxy Tab S11 Ultra 512GB Wi-Fi 版約 {{price:galaxy-tab/galaxy-tab-s11-ultra/512GB Wi-Fi}}，5G 版約 {{price:galaxy-tab/galaxy-tab-s11-ultra/512GB 5G}}。' },
+      { q: 'S Pen 要一併回收嗎？', a: 'Galaxy Tab S 系列（包括 FE）一般原裝附送 S Pen，回收時請一併交回，缺少 S Pen 可能會扣價。原裝鍵盤保護套可另行議價。' },
+      { q: 'Galaxy Tab 回收前要做甚麼？', a: '備份資料後，到「設定」登出 Samsung 帳戶及 Google 帳戶，再到「一般管理」>「重設」>「原廠資料重設」。未登出 Google 帳戶的平板會被原廠重設保護（FRP）鎖定，無法回收。' },
+    ],
+  },
   ipad: {
     h1: 'iPad 回收價格表',
     title: 'iPad 回收價 {year}｜iPad Pro／Air／mini 二手回收價格表',
@@ -36,6 +46,16 @@ export const categoryCopy: Record<string, { h1: string; title: string; intro: st
     faqs: [
       { q: 'MacBook 回收價受甚麼影響？', a: '晶片世代（M3 > M2 > M1 > Intel）、記憶體（16GB 高於 8GB）、儲存容量、電池循環次數及外觀。附原裝火牛可取較高價。' },
       { q: 'MacBook 回收前要做甚麼？', a: '用 Time Machine 備份，登出 Apple 帳户（會一併關閉「尋找」），然後在「系統設定」>「一般」>「轉移或重設」>「清除所有內容和設定」。' },
+    ],
+  },
+  android: {
+    h1: 'Android 手機回收價格表',
+    title: 'Android 手機回收價 {year}｜華為／小米／Sony／榮耀 Honor 二手回收價',
+    intro: '華為 Huawei、Sony Xperia、小米 Xiaomi、黑鯊 Black Shark 及榮耀 Honor 手機回收價。價格按型號及容量列出，以香港行貨及功能正常為準；未列出的 Android 型號歡迎查詢。',
+    faqs: [
+      { q: '哪款 Android 手機回收價最高？', a: '摺疊機及最新旗艦的回收價最高。以本站 {{date}} 參考價計，Honor Magic V6 512GB 約 {{price:android/honor-magic-v6/512GB}}，Xiaomi MIX Fold 4 12GB+512GB 約 {{price:android/xiaomi-mix-fold-4/12GB+512GB}}，Sony Xperia 1 V 512GB 約 {{price:android/sony-xperia-1-v/512GB}}。' },
+      { q: '華為手機回收要注意甚麼？', a: '回收前要登出華為帳號（HUAWEI ID），否則手機會被「查找手機」鎖定，無法重設使用。沒有 Google 服務的華為型號同樣可以回收。' },
+      { q: 'Android 手機回收前要做甚麼？', a: '備份資料，然後登出 Google 帳戶及品牌帳戶（例如華為帳號、小米帳號、榮耀帳號），取出 SIM 卡及記憶卡，再執行原廠資料重設。未登出帳戶的手機會被鎖定，無法回收。' },
     ],
   },
 };
