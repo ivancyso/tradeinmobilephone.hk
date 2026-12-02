@@ -24,11 +24,11 @@ const { placeholder = '輸入型號，例如：iPhone 17 Pro Max 256GB' } = Astr
   const input = document.getElementById('q') as HTMLInputElement;
   const box = document.getElementById('q-results') as HTMLDivElement;
   const index: Row[] = JSON.parse(document.getElementById('q-index')!.textContent || '[]');
-  const norm = (s: string) => s.toLowerCase().replace(/[\s"'()（）+]/g, '').replace(/三星/g, 'samsung').replace(/蘋果/g, '').replace(/(\d)pm/g, '$1promax').replace(/(\d)p(?!ro|lus)/g, '$1pro');
+  const norm = (s: string) => s.toLowerCase().replace(/[\s"'()（）+]/g, '').replace(/三星/g, 'samsung').replace(/華為/g, 'huawei').replace(/小米/g, 'xiaomi').replace(/榮耀/g, 'honor').replace(/黑鯊/g, 'blackshark').replace(/索尼/g, 'sony').replace(/蘋果/g, '').replace(/(\d)pm/g, '$1promax').replace(/(\d)p(?!ro|lus)/g, '$1pro');
   const items = index.flatMap(([name, path, brand, , vs]) =>
     vs.split('|').map((v) => {
       const [label, price] = v.split(':');
-      return { name, path, label, price: price ? Number(price) : null, key: norm(`${brand}${name}${label}`) };
+      return { name, path, label, price: price ? Number(price) : null, key: norm(`${/^Galaxy/.test(name) ? 'samsung' : ''}${brand}${name}${label}`) };
     }),
   );
   let active = -1;

@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-02",
   "currency": "HKD",
-  "_note": "價錢單位為港幣。先取 tradein.com.hk（iPhone 以首頁每日價目表為準）；tradein 沒有報價的才用 okhk.store，並以 \"source\": \"okhk\" 標示。price 為 null 即顯示「查詢報價」。更新後執行 npm run prices:snapshot。",
+  "_note": "價錢單位為港幣。Samsung、Galaxy Tab 及 Android 以我們自己的回收價目表為準，不在價目表上的型號／容量 price 設為 null（顯示「查詢報價」）。iPhone、iPad、MacBook：先取 tradein.com.hk（iPhone 以首頁每日價目表為準）；tradein 沒有報價的才用 okhk.store，並以 \"source\": \"okhk\" 標示。更新後執行 npm run prices:snapshot。",
   "categories": [
     {
       "slug": "iphone",
@@ -1035,18 +1035,15 @@
           "variants": [
             {
               "label": "256GB",
-              "price": 5500,
-              "source": "okhk"
+              "price": 5300
             },
             {
               "label": "512GB",
-              "price": 6000,
-              "source": "okhk"
+              "price": 6300
             },
             {
               "label": "1TB",
-              "price": 7400,
-              "source": "okhk"
+              "price": 8800
             }
           ]
         },
@@ -1061,13 +1058,11 @@
           "variants": [
             {
               "label": "256GB",
-              "price": 4300,
-              "source": "okhk"
+              "price": 4200
             },
             {
               "label": "512GB",
-              "price": 4550,
-              "source": "okhk"
+              "price": 4800
             }
           ]
         },
@@ -1082,8 +1077,11 @@
           "variants": [
             {
               "label": "256GB",
-              "price": 3350,
-              "source": "okhk"
+              "price": 3000
+            },
+            {
+              "label": "512GB",
+              "price": 3200
             }
           ]
         },
@@ -1095,18 +1093,15 @@
           "variants": [
             {
               "label": "256GB",
-              "price": 4650,
-              "source": "okhk"
+              "price": 4300
             },
             {
               "label": "512GB",
-              "price": 5400,
-              "source": "okhk"
+              "price": 4800
             },
             {
               "label": "1TB",
-              "price": 6250,
-              "source": "okhk"
+              "price": 6000
             }
           ],
           "tags": [
@@ -1121,13 +1116,11 @@
           "variants": [
             {
               "label": "256GB",
-              "price": 3250,
-              "source": "okhk"
+              "price": 3000
             },
             {
               "label": "512GB",
-              "price": 3600,
-              "source": "okhk"
+              "price": 3500
             }
           ]
         },
@@ -1143,13 +1136,38 @@
             },
             {
               "label": "256GB",
-              "price": 2800,
-              "source": "okhk"
+              "price": 2300
             },
             {
               "label": "512GB",
-              "price": 3150,
-              "source": "okhk"
+              "price": 2500
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-s25-edge",
+          "name": "Galaxy S25 Edge",
+          "year": 2025,
+          "series": "Galaxy S25 系列",
+          "variants": [
+            {
+              "label": "256GB",
+              "price": 2200
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-z-fold8-ultra",
+          "name": "Galaxy Z Fold8 Ultra",
+          "year": 2026,
+          "series": "Galaxy Z 摺疊系列",
+          "tags": [
+            "最新"
+          ],
+          "variants": [
+            {
+              "label": "512GB",
+              "price": 9500
             }
           ]
         },
@@ -1164,18 +1182,15 @@
           "variants": [
             {
               "label": "256GB",
-              "price": 10100,
-              "source": "okhk"
+              "price": 8000
             },
             {
               "label": "512GB",
-              "price": 11400,
-              "source": "okhk"
+              "price": 9000
             },
             {
               "label": "1TB",
-              "price": 14000,
-              "source": "okhk"
+              "price": null
             }
           ]
         },
@@ -1190,13 +1205,11 @@
           "variants": [
             {
               "label": "256GB",
-              "price": 7600,
-              "source": "okhk"
+              "price": null
             },
             {
               "label": "512GB",
-              "price": 8800,
-              "source": "okhk"
+              "price": null
             }
           ]
         },
@@ -1208,18 +1221,15 @@
           "variants": [
             {
               "label": "256GB",
-              "price": 7900,
-              "source": "okhk"
+              "price": 5000
             },
             {
               "label": "512GB",
-              "price": 8500,
-              "source": "okhk"
+              "price": 5500
             },
             {
               "label": "1TB",
-              "price": 9300,
-              "source": "okhk"
+              "price": 6000
             }
           ]
         },
@@ -1231,13 +1241,11 @@
           "variants": [
             {
               "label": "256GB",
-              "price": 3700,
-              "source": "okhk"
+              "price": 2500
             },
             {
               "label": "512GB",
-              "price": 4000,
-              "source": "okhk"
+              "price": 3000
             }
           ]
         },
@@ -1249,17 +1257,15 @@
           "variants": [
             {
               "label": "256GB",
-              "price": null
+              "price": 3500
             },
             {
               "label": "512GB",
-              "price": 5600,
-              "source": "okhk"
+              "price": 4000
             },
             {
               "label": "1TB",
-              "price": 6000,
-              "source": "okhk"
+              "price": null
             }
           ]
         },
@@ -1271,13 +1277,11 @@
           "variants": [
             {
               "label": "256GB",
-              "price": 2300,
-              "source": "okhk"
+              "price": 1400
             },
             {
               "label": "512GB",
-              "price": 2600,
-              "source": "okhk"
+              "price": 1800
             }
           ]
         },
@@ -1289,18 +1293,15 @@
           "variants": [
             {
               "label": "256GB",
-              "price": 3000,
-              "source": "okhk"
+              "price": 2000
             },
             {
               "label": "512GB",
-              "price": 3200,
-              "source": "okhk"
+              "price": 2200
             },
             {
               "label": "1TB",
-              "price": 3400,
-              "source": "okhk"
+              "price": null
             }
           ]
         },
@@ -1312,13 +1313,67 @@
           "variants": [
             {
               "label": "256GB",
-              "price": 1350,
-              "source": "okhk"
+              "price": 800
             },
             {
               "label": "512GB",
-              "price": 1450,
-              "source": "okhk"
+              "price": 900
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-z-fold4",
+          "name": "Galaxy Z Fold4",
+          "year": 2022,
+          "series": "Galaxy Z 摺疊系列",
+          "variants": [
+            {
+              "label": "256GB",
+              "price": 1300
+            },
+            {
+              "label": "512GB",
+              "price": 1500
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-z-flip4",
+          "name": "Galaxy Z Flip4",
+          "year": 2022,
+          "series": "Galaxy Z 摺疊系列",
+          "variants": [
+            {
+              "label": "256GB",
+              "price": 500
+            },
+            {
+              "label": "512GB",
+              "price": 600
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-z-fold3",
+          "name": "Galaxy Z Fold3",
+          "year": 2021,
+          "series": "Galaxy Z 摺疊系列",
+          "variants": [
+            {
+              "label": "512GB",
+              "price": 1100
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-z-fold2",
+          "name": "Galaxy Z Fold2",
+          "year": 2020,
+          "series": "Galaxy Z 摺疊系列",
+          "variants": [
+            {
+              "label": "512GB",
+              "price": 800
             }
           ]
         },
@@ -1330,18 +1385,15 @@
           "variants": [
             {
               "label": "256GB",
-              "price": 3550,
-              "source": "okhk"
+              "price": 2800
             },
             {
               "label": "512GB",
-              "price": 3850,
-              "source": "okhk"
+              "price": 3200
             },
             {
               "label": "1TB",
-              "price": 4250,
-              "source": "okhk"
+              "price": 3300
             }
           ]
         },
@@ -1353,13 +1405,11 @@
           "variants": [
             {
               "label": "256GB",
-              "price": 2250,
-              "source": "okhk"
+              "price": 1800
             },
             {
               "label": "512GB",
-              "price": 2550,
-              "source": "okhk"
+              "price": 2000
             }
           ]
         },
@@ -1371,13 +1421,11 @@
           "variants": [
             {
               "label": "256GB",
-              "price": 2000,
-              "source": "okhk"
+              "price": 1500
             },
             {
               "label": "512GB",
-              "price": 2400,
-              "source": "okhk"
+              "price": 1600
             }
           ]
         },
@@ -1385,22 +1433,67 @@
           "slug": "galaxy-s23-ultra",
           "name": "Galaxy S23 Ultra",
           "year": 2023,
-          "series": "Galaxy S23 或更舊",
+          "series": "Galaxy S23 系列",
           "variants": [
             {
               "label": "256GB",
-              "price": 2400,
-              "source": "okhk"
+              "price": 2000
             },
             {
               "label": "512GB",
-              "price": 2700,
-              "source": "okhk"
+              "price": 2200
             },
             {
               "label": "1TB",
-              "price": 2950,
-              "source": "okhk"
+              "price": 2300
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-s23-plus",
+          "name": "Galaxy S23+",
+          "year": 2023,
+          "series": "Galaxy S23 系列",
+          "variants": [
+            {
+              "label": "256GB",
+              "price": 1300
+            },
+            {
+              "label": "512GB",
+              "price": 1500
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-s23",
+          "name": "Galaxy S23",
+          "year": 2023,
+          "series": "Galaxy S23 系列",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 900
+            },
+            {
+              "label": "256GB",
+              "price": 1100
+            },
+            {
+              "label": "512GB",
+              "price": 1200
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-s23-fe",
+          "name": "Galaxy S23 FE",
+          "year": 2023,
+          "series": "Galaxy S23 系列",
+          "variants": [
+            {
+              "label": "256GB",
+              "price": 800
             }
           ]
         },
@@ -1408,7 +1501,7 @@
           "slug": "galaxy-s22-ultra",
           "name": "Galaxy S22 Ultra",
           "year": 2022,
-          "series": "Galaxy S23 或更舊",
+          "series": "Galaxy S22 系列",
           "variants": [
             {
               "label": "128GB",
@@ -1416,18 +1509,1103 @@
             },
             {
               "label": "256GB",
-              "price": 1850,
-              "source": "okhk"
+              "price": 1600
             },
             {
               "label": "512GB",
-              "price": 1950,
-              "source": "okhk"
+              "price": 1800
             },
             {
               "label": "1TB",
-              "price": 2100,
-              "source": "okhk"
+              "price": 2000
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-s22-plus",
+          "name": "Galaxy S22+",
+          "year": 2022,
+          "series": "Galaxy S22 系列",
+          "variants": [
+            {
+              "label": "256GB",
+              "price": 900
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-s22",
+          "name": "Galaxy S22",
+          "year": 2022,
+          "series": "Galaxy S22 系列",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 600
+            },
+            {
+              "label": "256GB",
+              "price": 700
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-s21-ultra",
+          "name": "Galaxy S21 Ultra",
+          "year": 2021,
+          "series": "Galaxy S21 系列",
+          "variants": [
+            {
+              "label": "256GB",
+              "price": 1200
+            },
+            {
+              "label": "512GB",
+              "price": 1300
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-s21-plus",
+          "name": "Galaxy S21+",
+          "year": 2021,
+          "series": "Galaxy S21 系列",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 900
+            },
+            {
+              "label": "256GB",
+              "price": 1000
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-s21",
+          "name": "Galaxy S21",
+          "year": 2021,
+          "series": "Galaxy S21 系列",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 700
+            },
+            {
+              "label": "256GB",
+              "price": 800
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-s21-fe",
+          "name": "Galaxy S21 FE",
+          "year": 2022,
+          "series": "Galaxy S21 系列",
+          "variants": [
+            {
+              "label": "256GB",
+              "price": 700
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-s20-ultra",
+          "name": "Galaxy S20 Ultra",
+          "year": 2020,
+          "series": "Galaxy S20 系列",
+          "variants": [
+            {
+              "label": "256GB",
+              "price": 1100
+            },
+            {
+              "label": "512GB",
+              "price": 1200
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-s20-plus",
+          "name": "Galaxy S20+",
+          "year": 2020,
+          "series": "Galaxy S20 系列",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 700
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-s20",
+          "name": "Galaxy S20",
+          "year": 2020,
+          "series": "Galaxy S20 系列",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 600
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-s20-fe",
+          "name": "Galaxy S20 FE",
+          "year": 2020,
+          "series": "Galaxy S20 系列",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 500
+            },
+            {
+              "label": "256GB",
+              "price": 600
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-note20-ultra",
+          "name": "Galaxy Note20 Ultra",
+          "year": 2020,
+          "series": "Galaxy Note 系列",
+          "variants": [
+            {
+              "label": "256GB",
+              "price": 1200
+            },
+            {
+              "label": "512GB",
+              "price": 1400
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-note20",
+          "name": "Galaxy Note20 5G",
+          "year": 2020,
+          "series": "Galaxy Note 系列",
+          "variants": [
+            {
+              "label": "256GB",
+              "price": 700
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-note10-plus",
+          "name": "Galaxy Note10+",
+          "year": 2019,
+          "series": "Galaxy Note 系列",
+          "variants": [
+            {
+              "label": "256GB",
+              "price": 700
+            },
+            {
+              "label": "512GB",
+              "price": 800
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-note10",
+          "name": "Galaxy Note10",
+          "year": 2019,
+          "series": "Galaxy Note 系列",
+          "variants": [
+            {
+              "label": "256GB",
+              "price": 300
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-note10-lite",
+          "name": "Galaxy Note10 Lite",
+          "year": 2020,
+          "series": "Galaxy Note 系列",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 300
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-note9",
+          "name": "Galaxy Note9",
+          "year": 2018,
+          "series": "Galaxy Note 系列",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 300
+            },
+            {
+              "label": "512GB",
+              "price": 500
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-note8",
+          "name": "Galaxy Note8",
+          "year": 2017,
+          "series": "Galaxy Note 系列",
+          "variants": [
+            {
+              "label": "64GB",
+              "price": 50
+            },
+            {
+              "label": "128GB",
+              "price": 200
+            },
+            {
+              "label": "256GB",
+              "price": 300
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-s10-plus",
+          "name": "Galaxy S10+",
+          "year": 2019,
+          "series": "Galaxy S10 或更舊",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 500
+            },
+            {
+              "label": "512GB",
+              "price": 600
+            },
+            {
+              "label": "1TB",
+              "price": 600
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-s10",
+          "name": "Galaxy S10",
+          "year": 2019,
+          "series": "Galaxy S10 或更舊",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 400
+            },
+            {
+              "label": "512GB",
+              "price": 500
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-s10e",
+          "name": "Galaxy S10e",
+          "year": 2019,
+          "series": "Galaxy S10 或更舊",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 200
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-s9-plus",
+          "name": "Galaxy S9+",
+          "year": 2018,
+          "series": "Galaxy S10 或更舊",
+          "variants": [
+            {
+              "label": "64GB",
+              "price": 150
+            },
+            {
+              "label": "128GB",
+              "price": 200
+            },
+            {
+              "label": "256GB",
+              "price": 300
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-s9",
+          "name": "Galaxy S9",
+          "year": 2018,
+          "series": "Galaxy S10 或更舊",
+          "variants": [
+            {
+              "label": "64GB",
+              "price": 100
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-s8-plus",
+          "name": "Galaxy S8+",
+          "year": 2017,
+          "series": "Galaxy S10 或更舊",
+          "variants": [
+            {
+              "label": "64GB",
+              "price": 150,
+              "note": "黑／藍／紫色"
+            },
+            {
+              "label": "128GB",
+              "price": 200,
+              "note": "黑／藍／紫色"
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-s8",
+          "name": "Galaxy S8",
+          "year": 2017,
+          "series": "Galaxy S10 或更舊",
+          "variants": [
+            {
+              "label": "64GB",
+              "price": 50,
+              "note": "黑／藍色"
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a57",
+          "name": "Galaxy A57",
+          "year": 2026,
+          "series": "Galaxy A 系列",
+          "tags": [
+            "最新"
+          ],
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 2000
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a56",
+          "name": "Galaxy A56",
+          "year": 2025,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 1400
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a55",
+          "name": "Galaxy A55",
+          "year": 2024,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 1200
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a54",
+          "name": "Galaxy A54",
+          "year": 2023,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 800
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a53",
+          "name": "Galaxy A53",
+          "year": 2022,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 700
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a52",
+          "name": "Galaxy A52",
+          "year": 2021,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 500
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a37",
+          "name": "Galaxy A37",
+          "year": 2026,
+          "series": "Galaxy A 系列",
+          "tags": [
+            "最新"
+          ],
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 1200
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a36",
+          "name": "Galaxy A36",
+          "year": 2025,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 900
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a35",
+          "name": "Galaxy A35",
+          "year": 2024,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 600
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a34",
+          "name": "Galaxy A34",
+          "year": 2023,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 600
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a33",
+          "name": "Galaxy A33",
+          "year": 2022,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 500
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a32",
+          "name": "Galaxy A32",
+          "year": 2021,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 400
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a23",
+          "name": "Galaxy A23",
+          "year": 2022,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 300
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a22",
+          "name": "Galaxy A22",
+          "year": 2021,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 300
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a15",
+          "name": "Galaxy A15",
+          "year": 2023,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 500
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a14",
+          "name": "Galaxy A14",
+          "year": 2023,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "64GB",
+              "price": 200
+            },
+            {
+              "label": "128GB",
+              "price": 300
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a12",
+          "name": "Galaxy A12",
+          "year": 2020,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 100
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a90",
+          "name": "Galaxy A90 5G",
+          "year": 2019,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 400
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a80",
+          "name": "Galaxy A80",
+          "year": 2019,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 300
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a71-5g",
+          "name": "Galaxy A71 5G",
+          "year": 2020,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 400
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a71",
+          "name": "Galaxy A71",
+          "year": 2020,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 300
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a70",
+          "name": "Galaxy A70",
+          "year": 2019,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 200
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a51-5g",
+          "name": "Galaxy A51 5G",
+          "year": 2020,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 300
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a51",
+          "name": "Galaxy A51",
+          "year": 2019,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 200
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a50s",
+          "name": "Galaxy A50s",
+          "year": 2019,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 300
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a42",
+          "name": "Galaxy A42 5G",
+          "year": 2020,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 400
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a40s",
+          "name": "Galaxy A40s",
+          "year": 2019,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 200
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a31",
+          "name": "Galaxy A31",
+          "year": 2020,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 250
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a21s",
+          "name": "Galaxy A21s",
+          "year": 2020,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 250
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a20s",
+          "name": "Galaxy A20s",
+          "year": 2019,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 200
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-a8-plus",
+          "name": "Galaxy A8+",
+          "year": 2018,
+          "series": "Galaxy A 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "galaxy-tab",
+      "name": "Galaxy Tab",
+      "label": "Samsung 平板回收價",
+      "models": [
+        {
+          "slug": "galaxy-tab-s11-ultra",
+          "name": "Galaxy Tab S11 Ultra",
+          "year": 2025,
+          "series": "Galaxy Tab S11 系列",
+          "variants": [
+            {
+              "label": "256GB Wi-Fi",
+              "price": 3800
+            },
+            {
+              "label": "512GB Wi-Fi",
+              "price": 4200
+            },
+            {
+              "label": "256GB 5G",
+              "price": 4100
+            },
+            {
+              "label": "512GB 5G",
+              "price": 4500
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-tab-s11",
+          "name": "Galaxy Tab S11",
+          "year": 2025,
+          "series": "Galaxy Tab S11 系列",
+          "variants": [
+            {
+              "label": "256GB Wi-Fi",
+              "price": 2700
+            },
+            {
+              "label": "512GB Wi-Fi",
+              "price": 3000
+            },
+            {
+              "label": "256GB 5G",
+              "price": 3000
+            },
+            {
+              "label": "512GB 5G",
+              "price": 3300
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-tab-s10-ultra",
+          "name": "Galaxy Tab S10 Ultra",
+          "year": 2024,
+          "series": "Galaxy Tab S10 系列",
+          "variants": [
+            {
+              "label": "512GB Wi-Fi",
+              "price": 3100
+            },
+            {
+              "label": "512GB 5G",
+              "price": 3400
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-tab-s10-plus",
+          "name": "Galaxy Tab S10+",
+          "year": 2024,
+          "series": "Galaxy Tab S10 系列",
+          "variants": [
+            {
+              "label": "256GB Wi-Fi",
+              "price": 2200
+            },
+            {
+              "label": "256GB 5G",
+              "price": 2500
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-tab-s10-fe-plus",
+          "name": "Galaxy Tab S10 FE+",
+          "year": 2025,
+          "series": "Galaxy Tab S10 系列",
+          "variants": [
+            {
+              "label": "256GB Wi-Fi",
+              "price": 1300
+            },
+            {
+              "label": "256GB 5G",
+              "price": 1500
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-tab-s10-fe",
+          "name": "Galaxy Tab S10 FE",
+          "year": 2025,
+          "series": "Galaxy Tab S10 系列",
+          "variants": [
+            {
+              "label": "256GB Wi-Fi",
+              "price": 1100
+            },
+            {
+              "label": "256GB 5G",
+              "price": 1300
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-tab-s9-ultra",
+          "name": "Galaxy Tab S9 Ultra",
+          "year": 2023,
+          "series": "Galaxy Tab S9 系列",
+          "variants": [
+            {
+              "label": "512GB Wi-Fi",
+              "price": 2500
+            },
+            {
+              "label": "512GB 5G",
+              "price": 2700
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-tab-s9-plus",
+          "name": "Galaxy Tab S9+",
+          "year": 2023,
+          "series": "Galaxy Tab S9 系列",
+          "variants": [
+            {
+              "label": "256GB Wi-Fi",
+              "price": 1600
+            },
+            {
+              "label": "256GB 5G",
+              "price": 1800
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-tab-s9",
+          "name": "Galaxy Tab S9",
+          "year": 2023,
+          "series": "Galaxy Tab S9 系列",
+          "variants": [
+            {
+              "label": "256GB Wi-Fi",
+              "price": 1500
+            },
+            {
+              "label": "256GB 5G",
+              "price": 1700
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-tab-s9-fe-plus",
+          "name": "Galaxy Tab S9 FE+",
+          "year": 2023,
+          "series": "Galaxy Tab S9 系列",
+          "variants": [
+            {
+              "label": "256GB Wi-Fi",
+              "price": 1300
+            },
+            {
+              "label": "256GB 5G",
+              "price": 1500
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-tab-s9-fe",
+          "name": "Galaxy Tab S9 FE",
+          "year": 2023,
+          "series": "Galaxy Tab S9 系列",
+          "variants": [
+            {
+              "label": "128GB Wi-Fi",
+              "price": 700
+            },
+            {
+              "label": "128GB 5G",
+              "price": 1000
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-tab-s8-ultra",
+          "name": "Galaxy Tab S8 Ultra",
+          "year": 2022,
+          "series": "Galaxy Tab S8 系列",
+          "variants": [
+            {
+              "label": "512GB Wi-Fi",
+              "price": 2000
+            },
+            {
+              "label": "512GB 5G",
+              "price": 2300
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-tab-s8-plus",
+          "name": "Galaxy Tab S8+",
+          "year": 2022,
+          "series": "Galaxy Tab S8 系列",
+          "variants": [
+            {
+              "label": "256GB Wi-Fi",
+              "price": 1200
+            },
+            {
+              "label": "256GB 5G",
+              "price": 1400
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-tab-s8",
+          "name": "Galaxy Tab S8",
+          "year": 2022,
+          "series": "Galaxy Tab S8 系列",
+          "variants": [
+            {
+              "label": "256GB Wi-Fi",
+              "price": 1000
+            },
+            {
+              "label": "256GB 5G",
+              "price": 1200
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-tab-s7-plus",
+          "name": "Galaxy Tab S7+",
+          "year": 2020,
+          "series": "Galaxy Tab S7 或更舊",
+          "variants": [
+            {
+              "label": "256GB Wi-Fi",
+              "price": 1200
+            },
+            {
+              "label": "256GB 5G",
+              "price": 1400
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-tab-s7",
+          "name": "Galaxy Tab S7",
+          "year": 2020,
+          "series": "Galaxy Tab S7 或更舊",
+          "variants": [
+            {
+              "label": "256GB Wi-Fi",
+              "price": 1000
+            },
+            {
+              "label": "256GB LTE",
+              "price": 1100
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-tab-s7-fe",
+          "name": "Galaxy Tab S7 FE",
+          "year": 2021,
+          "series": "Galaxy Tab S7 或更舊",
+          "variants": [
+            {
+              "label": "128GB Wi-Fi",
+              "price": 700
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-tab-s6",
+          "name": "Galaxy Tab S6",
+          "year": 2019,
+          "series": "Galaxy Tab S7 或更舊",
+          "variants": [
+            {
+              "label": "256GB Wi-Fi",
+              "price": 700
+            },
+            {
+              "label": "256GB 4G",
+              "price": 800
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-tab-s5e",
+          "name": "Galaxy Tab S5e",
+          "year": 2019,
+          "series": "Galaxy Tab S7 或更舊",
+          "variants": [
+            {
+              "label": "Wi-Fi",
+              "price": 200
+            },
+            {
+              "label": "4G",
+              "price": 300
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-tab-a9-plus",
+          "name": "Galaxy Tab A9+ 11\"",
+          "year": 2023,
+          "series": "Galaxy Tab A 系列",
+          "variants": [
+            {
+              "label": "5G",
+              "price": 500
+            }
+          ]
+        },
+        {
+          "slug": "galaxy-tab-a9",
+          "name": "Galaxy Tab A9 8.7\"",
+          "year": 2023,
+          "series": "Galaxy Tab A 系列",
+          "variants": [
+            {
+              "label": "Wi-Fi",
+              "price": 300
             }
           ]
         }
@@ -2575,6 +3753,980 @@
             {
               "label": "1.6GHz x2 / i5 / 8 GB / 128 GB",
               "price": 1000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "android",
+      "name": "Android",
+      "label": "Android 手機回收價",
+      "models": [
+        {
+          "slug": "huawei-p60-pro",
+          "name": "Huawei P60 Pro",
+          "year": 2023,
+          "series": "華為 Huawei P 系列",
+          "variants": [
+            {
+              "label": "256GB",
+              "price": 1500
+            }
+          ]
+        },
+        {
+          "slug": "huawei-p50-pro",
+          "name": "Huawei P50 Pro",
+          "year": 2021,
+          "series": "華為 Huawei P 系列",
+          "variants": [
+            {
+              "label": "256GB",
+              "price": 900
+            }
+          ]
+        },
+        {
+          "slug": "huawei-p40-pro-plus",
+          "name": "Huawei P40 Pro+",
+          "year": 2020,
+          "series": "華為 Huawei P 系列",
+          "variants": [
+            {
+              "label": "512GB",
+              "price": 1200
+            }
+          ]
+        },
+        {
+          "slug": "huawei-p40-pro",
+          "name": "Huawei P40 Pro",
+          "year": 2020,
+          "series": "華為 Huawei P 系列",
+          "variants": [
+            {
+              "label": "256GB",
+              "price": 900
+            }
+          ]
+        },
+        {
+          "slug": "huawei-p40",
+          "name": "Huawei P40",
+          "year": 2020,
+          "series": "華為 Huawei P 系列",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 700
+            }
+          ]
+        },
+        {
+          "slug": "huawei-p30-pro",
+          "name": "Huawei P30 Pro",
+          "year": 2019,
+          "series": "華為 Huawei P 系列",
+          "variants": [
+            {
+              "label": "256GB",
+              "price": 400
+            }
+          ]
+        },
+        {
+          "slug": "huawei-p30",
+          "name": "Huawei P30",
+          "year": 2019,
+          "series": "華為 Huawei P 系列",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 200
+            }
+          ]
+        },
+        {
+          "slug": "huawei-p30-lite",
+          "name": "Huawei P30 lite",
+          "year": 2019,
+          "series": "華為 Huawei P 系列",
+          "variants": [
+            {
+              "label": "雙卡",
+              "price": 200
+            }
+          ]
+        },
+        {
+          "slug": "huawei-p20-pro",
+          "name": "Huawei P20 Pro",
+          "year": 2018,
+          "series": "華為 Huawei P 系列",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 150
+            }
+          ]
+        },
+        {
+          "slug": "huawei-p20",
+          "name": "Huawei P20",
+          "year": 2018,
+          "series": "華為 Huawei P 系列",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 100
+            }
+          ]
+        },
+        {
+          "slug": "huawei-mate-50-rs",
+          "name": "Huawei Mate 50 RS 保時捷設計",
+          "year": 2022,
+          "series": "華為 Huawei Mate 系列",
+          "variants": [
+            {
+              "label": "512GB",
+              "price": 2300
+            }
+          ]
+        },
+        {
+          "slug": "huawei-mate-50-pro",
+          "name": "Huawei Mate 50 Pro",
+          "year": 2022,
+          "series": "華為 Huawei Mate 系列",
+          "variants": [
+            {
+              "label": "256GB",
+              "price": 1200
+            },
+            {
+              "label": "512GB",
+              "price": 1300
+            }
+          ]
+        },
+        {
+          "slug": "huawei-mate-50e",
+          "name": "Huawei Mate 50E",
+          "year": 2023,
+          "series": "華為 Huawei Mate 系列",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 700
+            },
+            {
+              "label": "256GB",
+              "price": 800
+            }
+          ]
+        },
+        {
+          "slug": "huawei-mate-xs",
+          "name": "Huawei Mate Xs",
+          "year": 2020,
+          "series": "華為 Huawei Mate 系列",
+          "variants": [
+            {
+              "label": "512GB",
+              "price": 1600
+            }
+          ]
+        },
+        {
+          "slug": "huawei-mate-40-pro",
+          "name": "Huawei Mate 40 Pro",
+          "year": 2020,
+          "series": "華為 Huawei Mate 系列",
+          "variants": [
+            {
+              "label": "256GB",
+              "price": 1200
+            }
+          ]
+        },
+        {
+          "slug": "huawei-mate-30-pro",
+          "name": "Huawei Mate 30 Pro",
+          "year": 2019,
+          "series": "華為 Huawei Mate 系列",
+          "variants": [
+            {
+              "label": "256GB",
+              "price": 800
+            }
+          ]
+        },
+        {
+          "slug": "huawei-mate-30",
+          "name": "Huawei Mate 30",
+          "year": 2019,
+          "series": "華為 Huawei Mate 系列",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 300
+            }
+          ]
+        },
+        {
+          "slug": "huawei-mate-20-pro",
+          "name": "Huawei Mate 20 Pro",
+          "year": 2018,
+          "series": "華為 Huawei Mate 系列",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 250
+            },
+            {
+              "label": "256GB",
+              "price": 300
+            }
+          ]
+        },
+        {
+          "slug": "huawei-mate-20-x",
+          "name": "Huawei Mate 20 X",
+          "year": 2018,
+          "series": "華為 Huawei Mate 系列",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 300
+            }
+          ]
+        },
+        {
+          "slug": "huawei-mate-20",
+          "name": "Huawei Mate 20",
+          "year": 2018,
+          "series": "華為 Huawei Mate 系列",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 200
+            }
+          ]
+        },
+        {
+          "slug": "huawei-nova-7",
+          "name": "Huawei nova 7 5G",
+          "year": 2020,
+          "series": "華為 Huawei nova／Y 系列",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": null
+            },
+            {
+              "label": "256GB",
+              "price": 300
+            }
+          ]
+        },
+        {
+          "slug": "huawei-nova-7-se",
+          "name": "Huawei nova 7 SE",
+          "year": 2020,
+          "series": "華為 Huawei nova／Y 系列",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 250
+            }
+          ]
+        },
+        {
+          "slug": "huawei-nova-7i",
+          "name": "Huawei nova 7i",
+          "year": 2020,
+          "series": "華為 Huawei nova／Y 系列",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 200
+            }
+          ]
+        },
+        {
+          "slug": "huawei-nova-5t",
+          "name": "Huawei nova 5T",
+          "year": 2019,
+          "series": "華為 Huawei nova／Y 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 100
+            }
+          ]
+        },
+        {
+          "slug": "huawei-nova-5",
+          "name": "Huawei nova 5",
+          "year": 2019,
+          "series": "華為 Huawei nova／Y 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 100
+            }
+          ]
+        },
+        {
+          "slug": "huawei-y9s",
+          "name": "Huawei Y9s",
+          "year": 2019,
+          "series": "華為 Huawei nova／Y 系列",
+          "variants": [
+            {
+              "label": "128GB",
+              "price": 200
+            }
+          ]
+        },
+        {
+          "slug": "huawei-y9-prime-2019",
+          "name": "Huawei Y9 Prime 2019",
+          "year": 2019,
+          "series": "華為 Huawei nova／Y 系列",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 100
+            }
+          ]
+        },
+        {
+          "slug": "sony-xperia-1-v",
+          "name": "Sony Xperia 1 V",
+          "year": 2023,
+          "series": "Sony Xperia",
+          "variants": [
+            {
+              "label": "512GB",
+              "price": 2200
+            }
+          ]
+        },
+        {
+          "slug": "sony-xperia-5-iv",
+          "name": "Sony Xperia 5 IV",
+          "year": 2022,
+          "series": "Sony Xperia",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 1600
+            }
+          ]
+        },
+        {
+          "slug": "sony-xperia-1-iv",
+          "name": "Sony Xperia 1 IV",
+          "year": 2022,
+          "series": "Sony Xperia",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 1300
+            }
+          ]
+        },
+        {
+          "slug": "sony-xperia-pro-i",
+          "name": "Sony Xperia PRO-I",
+          "year": 2021,
+          "series": "Sony Xperia",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 1200
+            }
+          ]
+        },
+        {
+          "slug": "sony-xperia-1-iii",
+          "name": "Sony Xperia 1 III",
+          "year": 2021,
+          "series": "Sony Xperia",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 800
+            }
+          ]
+        },
+        {
+          "slug": "sony-xperia-5-iii",
+          "name": "Sony Xperia 5 III",
+          "year": 2021,
+          "series": "Sony Xperia",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 700
+            }
+          ]
+        },
+        {
+          "slug": "sony-xperia-10-iv",
+          "name": "Sony Xperia 10 IV",
+          "year": 2022,
+          "series": "Sony Xperia",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 500
+            }
+          ]
+        },
+        {
+          "slug": "sony-xperia-1-ii",
+          "name": "Sony Xperia 1 II",
+          "year": 2020,
+          "series": "Sony Xperia",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 400
+            }
+          ]
+        },
+        {
+          "slug": "sony-xperia-5-ii",
+          "name": "Sony Xperia 5 II",
+          "year": 2020,
+          "series": "Sony Xperia",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 400
+            }
+          ]
+        },
+        {
+          "slug": "sony-xperia-10-iii",
+          "name": "Sony Xperia 10 III",
+          "year": 2021,
+          "series": "Sony Xperia",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 300
+            }
+          ]
+        },
+        {
+          "slug": "sony-xperia-1",
+          "name": "Sony Xperia 1（J9110）",
+          "year": 2019,
+          "series": "Sony Xperia",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 200
+            }
+          ]
+        },
+        {
+          "slug": "sony-xperia-5",
+          "name": "Sony Xperia 5（J9210）",
+          "year": 2019,
+          "series": "Sony Xperia",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 200
+            }
+          ]
+        },
+        {
+          "slug": "sony-xperia-10-plus",
+          "name": "Sony Xperia 10 Plus（I4293）",
+          "year": 2019,
+          "series": "Sony Xperia",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 100
+            }
+          ]
+        },
+        {
+          "slug": "sony-xperia-10",
+          "name": "Sony Xperia 10（I4193）",
+          "year": 2019,
+          "series": "Sony Xperia",
+          "variants": [
+            {
+              "label": "所有容量",
+              "price": 100
+            }
+          ]
+        },
+        {
+          "slug": "xiaomi-mix-fold-4",
+          "name": "Xiaomi MIX Fold 4",
+          "year": 2024,
+          "series": "小米 Xiaomi MIX Fold 摺疊系列",
+          "variants": [
+            {
+              "label": "12GB+256GB",
+              "price": 3300
+            },
+            {
+              "label": "12GB+512GB",
+              "price": 3600
+            }
+          ]
+        },
+        {
+          "slug": "xiaomi-mix-fold-3",
+          "name": "Xiaomi MIX Fold 3",
+          "year": 2023,
+          "series": "小米 Xiaomi MIX Fold 摺疊系列",
+          "variants": [
+            {
+              "label": "12GB+256GB",
+              "price": 2500
+            },
+            {
+              "label": "12GB+512GB",
+              "price": 2800
+            }
+          ]
+        },
+        {
+          "slug": "xiaomi-mix-fold-2",
+          "name": "Xiaomi MIX Fold 2",
+          "year": 2022,
+          "series": "小米 Xiaomi MIX Fold 摺疊系列",
+          "variants": [
+            {
+              "label": "12GB+256GB",
+              "price": 1800
+            },
+            {
+              "label": "12GB+512GB",
+              "price": 1900
+            }
+          ]
+        },
+        {
+          "slug": "xiaomi-14-ultra",
+          "name": "Xiaomi 14 Ultra（小米 14 Ultra）",
+          "year": 2024,
+          "series": "小米 Xiaomi 旗艦系列",
+          "variants": [
+            {
+              "label": "12GB+256GB",
+              "price": 2000
+            },
+            {
+              "label": "16GB+512GB",
+              "price": 2200
+            },
+            {
+              "label": "16GB+1TB",
+              "price": 2500
+            }
+          ]
+        },
+        {
+          "slug": "xiaomi-14-pro",
+          "name": "Xiaomi 14 Pro（小米 14 Pro）",
+          "year": 2023,
+          "series": "小米 Xiaomi 旗艦系列",
+          "variants": [
+            {
+              "label": "12GB+256GB",
+              "price": 1300
+            },
+            {
+              "label": "16GB+512GB",
+              "price": 1400
+            },
+            {
+              "label": "16GB+1TB",
+              "price": 1500
+            }
+          ]
+        },
+        {
+          "slug": "xiaomi-13-ultra",
+          "name": "Xiaomi 13 Ultra（小米 13 Ultra）",
+          "year": 2023,
+          "series": "小米 Xiaomi 旗艦系列",
+          "variants": [
+            {
+              "label": "12GB+256GB",
+              "price": 1300
+            },
+            {
+              "label": "16GB+512GB",
+              "price": 1400
+            }
+          ]
+        },
+        {
+          "slug": "xiaomi-13-pro",
+          "name": "Xiaomi 13 Pro（小米 13 Pro）",
+          "year": 2022,
+          "series": "小米 Xiaomi 旗艦系列",
+          "variants": [
+            {
+              "label": "8GB+256GB",
+              "price": 700
+            },
+            {
+              "label": "12GB+256GB",
+              "price": 900
+            },
+            {
+              "label": "12GB+512GB",
+              "price": 1000
+            }
+          ]
+        },
+        {
+          "slug": "xiaomi-13",
+          "name": "Xiaomi 13（小米 13）",
+          "year": 2022,
+          "series": "小米 Xiaomi 旗艦系列",
+          "variants": [
+            {
+              "label": "8GB+256GB",
+              "price": 700
+            },
+            {
+              "label": "12GB+256GB",
+              "price": 800
+            },
+            {
+              "label": "12GB+512GB",
+              "price": 900
+            }
+          ]
+        },
+        {
+          "slug": "xiaomi-12s-ultra",
+          "name": "Xiaomi 12S Ultra（小米 12S Ultra）",
+          "year": 2022,
+          "series": "小米 Xiaomi 旗艦系列",
+          "variants": [
+            {
+              "label": "12GB+256GB",
+              "price": 900
+            }
+          ]
+        },
+        {
+          "slug": "xiaomi-11-ultra",
+          "name": "Xiaomi 11 Ultra（小米 11 Ultra）",
+          "year": 2021,
+          "series": "小米 Xiaomi 旗艦系列",
+          "variants": [
+            {
+              "label": "8GB+256GB",
+              "price": 700
+            },
+            {
+              "label": "12GB+256GB",
+              "price": 800
+            },
+            {
+              "label": "12GB+512GB",
+              "price": 900
+            }
+          ]
+        },
+        {
+          "slug": "xiaomi-11-pro",
+          "name": "Xiaomi 11 Pro（小米 11 Pro）",
+          "year": 2021,
+          "series": "小米 Xiaomi 旗艦系列",
+          "variants": [
+            {
+              "label": "8GB+256GB",
+              "price": 600
+            }
+          ]
+        },
+        {
+          "slug": "xiaomi-11",
+          "name": "Xiaomi 11（小米 11）",
+          "year": 2021,
+          "series": "小米 Xiaomi 旗艦系列",
+          "variants": [
+            {
+              "label": "8GB+256GB",
+              "price": 500
+            }
+          ]
+        },
+        {
+          "slug": "xiaomi-10-pro",
+          "name": "Xiaomi 10 Pro（小米 10 Pro）",
+          "year": 2020,
+          "series": "小米 Xiaomi 旗艦系列",
+          "variants": [
+            {
+              "label": "12GB+256GB",
+              "price": 400
+            }
+          ]
+        },
+        {
+          "slug": "black-shark-4s-pro",
+          "name": "Black Shark 4S Pro（黑鯊 4S Pro）",
+          "year": 2021,
+          "series": "黑鯊 Black Shark",
+          "variants": [
+            {
+              "label": "12GB+256GB",
+              "price": 600
+            },
+            {
+              "label": "16GB+512GB",
+              "price": 700
+            }
+          ]
+        },
+        {
+          "slug": "black-shark-4-pro",
+          "name": "Black Shark 4 Pro（黑鯊 4 Pro）",
+          "year": 2021,
+          "series": "黑鯊 Black Shark",
+          "variants": [
+            {
+              "label": "8GB+256GB",
+              "price": 300
+            },
+            {
+              "label": "12GB+256GB",
+              "price": 400
+            },
+            {
+              "label": "16GB+512GB",
+              "price": 500
+            }
+          ]
+        },
+        {
+          "slug": "black-shark-3-pro",
+          "name": "Black Shark 3 Pro（黑鯊 3 Pro）",
+          "year": 2020,
+          "series": "黑鯊 Black Shark",
+          "variants": [
+            {
+              "label": "8GB+128GB",
+              "price": 300
+            },
+            {
+              "label": "8GB+256GB",
+              "price": 350
+            },
+            {
+              "label": "12GB+256GB",
+              "price": 400
+            },
+            {
+              "label": "12GB+512GB",
+              "price": 500
+            }
+          ]
+        },
+        {
+          "slug": "honor-magic-v6",
+          "name": "Honor Magic V6",
+          "year": 2026,
+          "series": "榮耀 Honor Magic V 摺疊系列",
+          "tags": [
+            "最新"
+          ],
+          "variants": [
+            {
+              "label": "512GB",
+              "price": 7300
+            }
+          ]
+        },
+        {
+          "slug": "honor-magic-v5",
+          "name": "Honor Magic V5",
+          "year": 2025,
+          "series": "榮耀 Honor Magic V 摺疊系列",
+          "variants": [
+            {
+              "label": "512GB",
+              "price": 5100
+            }
+          ]
+        },
+        {
+          "slug": "honor-magic-v3",
+          "name": "Honor Magic V3",
+          "year": 2024,
+          "series": "榮耀 Honor Magic V 摺疊系列",
+          "variants": [
+            {
+              "label": "512GB",
+              "price": 3200
+            }
+          ]
+        },
+        {
+          "slug": "honor-magic-vs3",
+          "name": "Honor Magic Vs3",
+          "year": 2024,
+          "series": "榮耀 Honor Magic V 摺疊系列",
+          "variants": [
+            {
+              "label": "512GB",
+              "price": 2600
+            }
+          ]
+        },
+        {
+          "slug": "honor-magic-v2",
+          "name": "Honor Magic V2",
+          "year": 2023,
+          "series": "榮耀 Honor Magic V 摺疊系列",
+          "variants": [
+            {
+              "label": "512GB",
+              "price": 2200
+            }
+          ]
+        },
+        {
+          "slug": "honor-magic-vs2",
+          "name": "Honor Magic Vs2",
+          "year": 2023,
+          "series": "榮耀 Honor Magic V 摺疊系列",
+          "variants": [
+            {
+              "label": "512GB",
+              "price": 2000
+            }
+          ]
+        },
+        {
+          "slug": "honor-magic-vs",
+          "name": "Honor Magic Vs",
+          "year": 2022,
+          "series": "榮耀 Honor Magic V 摺疊系列",
+          "variants": [
+            {
+              "label": "512GB",
+              "price": 1500
+            }
+          ]
+        },
+        {
+          "slug": "honor-magic-6-pro",
+          "name": "Honor Magic6 Pro",
+          "year": 2024,
+          "series": "榮耀 Honor Magic 系列",
+          "variants": [
+            {
+              "label": "512GB",
+              "price": 1800
+            }
+          ]
+        },
+        {
+          "slug": "honor-magic-5-pro",
+          "name": "Honor Magic5 Pro",
+          "year": 2023,
+          "series": "榮耀 Honor Magic 系列",
+          "variants": [
+            {
+              "label": "512GB",
+              "price": 1200
+            }
+          ]
+        },
+        {
+          "slug": "honor-magic-4-pro",
+          "name": "Honor Magic4 Pro",
+          "year": 2022,
+          "series": "榮耀 Honor Magic 系列",
+          "variants": [
+            {
+              "label": "256GB",
+              "price": 800
+            }
+          ]
+        },
+        {
+          "slug": "honor-90",
+          "name": "Honor 90",
+          "year": 2023,
+          "series": "榮耀 Honor 數字系列",
+          "variants": [
+            {
+              "label": "512GB",
+              "price": 700
+            }
+          ]
+        },
+        {
+          "slug": "honor-80-pro",
+          "name": "Honor 80 Pro",
+          "year": 2022,
+          "series": "榮耀 Honor 數字系列",
+          "variants": [
+            {
+              "label": "512GB",
+              "price": 800
+            }
+          ]
+        },
+        {
+          "slug": "honor-70-pro-plus",
+          "name": "Honor 70 Pro+",
+          "year": 2022,
+          "series": "榮耀 Honor 數字系列",
+          "variants": [
+            {
+              "label": "256GB",
+              "price": 700
+            }
+          ]
+        },
+        {
+          "slug": "honor-70-pro",
+          "name": "Honor 70 Pro",
+          "year": 2022,
+          "series": "榮耀 Honor 數字系列",
+          "variants": [
+            {
+              "label": "256GB",
+              "price": 600
+            }
+          ]
+        },
+        {
+          "slug": "honor-view-20",
+          "name": "Honor View20（V20）",
+          "year": 2019,
+          "series": "榮耀 Honor 數字系列",
+          "variants": [
+            {
+              "label": "6GB+128GB",
+              "price": 200
+            },
+            {
+              "label": "8GB+256GB",
+              "price": 200
             }
           ]
         }

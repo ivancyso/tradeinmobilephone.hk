@@ -19,6 +19,7 @@ const hi = maxPrice(model);
 const lo = minPrice(model);
 const priced = model.variants.filter((v) => v.price != null);
 const isMac = cat.slug === 'macbook';
+const isApple = ['iphone', 'ipad', 'macbook'].includes(cat.slug);
 
 const title = `${model.name} 回收價 ${year}｜二手收機價${hi ? ` 最高 ${fmt(hi)}` : ' 即時報價'}`;
 const description = hi
@@ -30,7 +31,7 @@ const idx = cat.models.indexOf(model);
 const related = [...cat.models.filter((m) => m.series === model.series && m.slug !== model.slug), ...cat.models.slice(Math.max(0, idx - 2), idx + 3)]
   .filter((m, i, arr) => m.slug !== model.slug && arr.findIndex((x) => x.slug === m.slug) === i)
   .slice(0, 6);
-const topicFor: Record<string, string> = { iphone: 'iphone-price', samsung: 'samsung', ipad: 'ipad-mac', macbook: 'ipad-mac' };
+const topicFor: Record<string, string> = { iphone: 'iphone-price', samsung: 'samsung', 'galaxy-tab': 'samsung', ipad: 'ipad-mac', macbook: 'ipad-mac' };
 const guides = (await getCollection('guides'))
   .filter((g) => g.data.topic === topicFor[cat.slug] || g.data.category === cat.slug)
   .sort((a, b) => (a.data.role === 'pillar' ? -1 : 0) - (b.data.role === 'pillar' ? -1 : 0))
@@ -43,9 +44,11 @@ const faqs = [
     : { q: `${model.name} 回收價是多少？`, a: `${model.name} 回收價按當日市場行情逐部報價。請提交${isMac ? '配置' : '容量'}、成色及${isMac ? '電池循環次數' : '電池健康度'}，我們會盡快回覆確實價錢。` },
   { q: `${model.name} 回收會扣價的情況有哪些？`, a: isMac
       ? '常見扣價原因：屏幕有壓痕或塗層脫落、鍵盤或觸控板失靈、電池循環次數高或顯示「建議維修」、機身凹痕，以及沒有原裝火牛。'
-      : '常見扣價原因：屏幕或背玻璃有花痕／裂痕、電池健康度低於 90%、Face ID 或相機失靈、曾更換非原廠零件，以及屬於水貨或有網絡鎖。' },
-  { q: `出售 ${model.name} 前要做甚麼？`, a: cat.slug === 'samsung'
+      : `常見扣價原因：屏幕或背玻璃有花痕／裂痕、電池健康度低於 90%、${isApple ? 'Face ID' : '指紋或臉部辨識'}或相機失靈、曾更換非原廠零件，以及屬於水貨或有網絡鎖。` },
+  { q: `出售 ${model.name} 前要做甚麼？`, a: cat.slug === 'samsung' || cat.slug === 'galaxy-tab'
       ? '備份資料至 Samsung Cloud 或 Google 帳戶，登出 Samsung 及 Google 帳戶，取出 SIM 卡及記憶卡，然後到「一般管理」>「重設」>「原廠資料重設」。'
+      : !isApple
+      ? '備份資料，登出 Google 帳戶及品牌帳戶（例如華為帳號、小米帳號、榮耀帳號），取出 SIM 卡及記憶卡，然後執行原廠資料重設。'
       : '先備份至 iCloud 或電腦，登出 Apple 帳户（前稱 Apple ID，登出時會一併關閉「尋找」），然後選擇「清除所有內容和設定」。未登出 Apple 帳户的裝置無法回收。' },
 ];
 
